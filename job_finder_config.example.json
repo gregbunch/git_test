@@ -1,0 +1,36 @@
+{
+  "location": "Sawyer, MI 49125",
+  "radius_miles": 40,
+  "min_salary": 65000,
+  "max_salary": 105000,
+  "education": "BS in Business",
+  "experience": [
+    "Manufacturing (LEAN, QA, Operations)",
+    "Hospitality Management"
+  ],
+  "skills": [
+    "Problem Solving",
+    "Customer Service",
+    "Operations Management",
+    "Quality Assurance",
+    "LEAN Manufacturing",
+    "Team Leadership"
+  ],
+  "schedule_requirements": {
+    "custody_arrangement": "2-2-3",
+    "flexibility_needed": true,
+    "weekend_work_acceptable": "without_kids_only",
+    "night_restrictions": "no_nights_with_kids"
+  },
+  "work_environment_preferences": {
+    "consistent_policies": "required",
+    "stable_management": "required",
+    "adhd_friendly": true
+  },
+  "api_keys": {
+    "adzuna_app_id": "YOUR_ADZUNA_APP_ID_HERE",
+    "adzuna_api_key": "YOUR_ADZUNA_API_KEY_HERE",
+    "usajobs_key": "YOUR_USAJOBS_KEY_HERE",
+    "rapidapi_key": "YOUR_RAPIDAPI_KEY_HERE"
+  }
+}
