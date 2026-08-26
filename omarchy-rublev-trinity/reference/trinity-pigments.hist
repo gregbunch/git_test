@@ -1,0 +1,24 @@
+# Reference histogram for Rublev's Trinity (Angels at Mamre), c. 1411-1425,
+# Tretyakov Gallery. Approximate colour areas of the icon in its present,
+# aged state, in the format ImageMagick's `histogram:info:-` emits.
+#
+# This is the FALLBACK source for the shipped palette. Running install.sh
+# against your own scan of the icon replaces it with real extracted pixels.
+#
+#   count: (r,g,b) #RRGGBB srgb(r,g,b)
+     28000: (176,141, 87) #B08D57 srgb(176,141,87)
+     16000: (201,169,105) #C9A969 srgb(201,169,105)
+      9000: (214,193,150) #D6C196 srgb(214,193,150)
+      7500: (232,220,192) #E8DCC0 srgb(232,220,192)
+      6000: ( 58, 90,140) #3A5A8C srgb(58,90,140)
+      4200: ( 46, 74,125) #2E4A7D srgb(46,74,125)
+      5200: (125, 58, 46) #7D3A2E srgb(125,58,46)
+      3600: (139, 66, 50) #8B4232 srgb(139,66,50)
+      4800: ( 95,122, 92) #5F7A5C srgb(95,122,92)
+      3100: (107,138,107) #6B8A6B srgb(107,138,107)
+      2600: ( 93,138,138) #5D8A8A srgb(93,138,138)
+      3400: (139, 95,109) #8B5F6D srgb(139,95,109)
+     11000: ( 42, 31, 26) #2A1F1A srgb(42,31,26)
+      7000: ( 61, 46, 35) #3D2E23 srgb(61,46,35)
+      5000: ( 89, 68, 48) #594430 srgb(89,68,48)
+      3000: (240,233,214) #F0E9D6 srgb(240,233,214)

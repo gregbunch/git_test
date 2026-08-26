@@ -1,0 +1,39 @@
+# Rublev Trinity - palette extracted from the icon by bin/rublev-extract
+# Source image: trinity-pigments.hist
+# Every colour below clears a WCAG contrast floor against `background`.
+
+mode = "dark"
+
+accent = "#b58e52"
+selection = "#4a3426"
+muted = "#7e604e"
+
+background = "#130e0b"
+dark_background = "#0d0a08"
+darker_background = "#0a0706"
+lighter_background = "#1e1611"
+
+foreground = "#dfd6c3"
+dark_foreground = "#897c62"
+light_foreground = "#ebe6db"
+bright_foreground = "#f5f3ef"
+
+red = "#c26959"
+yellow = "#b08d57"
+green = "#4d9146"
+cyan = "#4b9c9c"
+blue = "#5f83bd"
+magenta = "#b86b83"
+
+bright_red = "#d7988c"
+bright_yellow = "#c2a578"
+bright_green = "#6fb866"
+bright_cyan = "#63b7b7"
+bright_blue = "#8ea9d3"
+bright_magenta = "#cf98aa"
+
+# Gold ground into lapis robe, the icon's two signature colours.
+hyprland_active_border = "rgba(b58e52ee) rgba(547bb8ee) 45deg"
+hyprland_inactive_border = "rgb(1e1611)"
+active_border_color = "#b58e52"
+active_tab_background = "#4a3426"
